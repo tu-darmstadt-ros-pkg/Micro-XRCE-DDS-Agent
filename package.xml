@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>microxrcedds_agent</name>
+  <version>3.0.2</version>
+  <description>
+    eProsima Micro XRCE-DDS Agent (MicroXRCEAgent): bridges XRCE-DDS clients such as PX4's
+    uxrce_dds_client to DDS. Built against the system (ROS 2) Fast-DDS, Fast-CDR and spdlog.
+  </description>
+  <maintainer email="konstanti.stute@stud.tu-darmstadt.de">Konstantin Stute</maintainer>
+  <license>Apache-2.0</license>
+  <url type="website">https://github.com/eProsima/Micro-XRCE-DDS-Agent</url>
+  <author>eProsima</author>
+
+  <buildtool_depend>cmake</buildtool_depend>
+
+  <depend>fastcdr</depend>
+  <depend>fastdds</depend>
+  <depend>spdlog</depend>
+
+  <export>
+    <build_type>cmake</build_type>
+  </export>
+</package>

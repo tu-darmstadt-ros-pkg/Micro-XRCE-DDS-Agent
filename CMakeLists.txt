@@ -20,20 +20,23 @@ cmake_minimum_required(VERSION 3.16 FATAL_ERROR)
 ###############################################################################
 # Build options
 ###############################################################################
-option(UAGENT_SUPERBUILD "Enable superbuild compilation." ON)
+# Hector (branch lyrical): defaults for a ROS 2 Lyrical debian build without extra cmake args
+# (Hector build server): no superbuild (nothing is downloaded), Fast-DDS / Fast-CDR / spdlog from
+# the system, P2P profile off (it would need the Micro XRCE-DDS client).
+option(UAGENT_SUPERBUILD "Enable superbuild compilation." OFF)
 option(UAGENT_BUILD_TESTS "Build tests." OFF)
 option(UAGENT_INSTALLER "Build Windows installer." OFF)
 option(UAGENT_ISOLATED_INSTALL "Install the project and dependencies into separated folders with version control." OFF)
 option(UAGENT_USE_INTERNAL_GTEST "Enable internal GTest libraries." OFF)
 option(BUILD_SHARED_LIBS "Control shared/static building." ON)
 
-option(UAGENT_USE_SYSTEM_FASTDDS "Force find and use system installed Fast-DDS." OFF)
-option(UAGENT_USE_SYSTEM_FASTCDR "Force find and use system installed Fast-CDR." OFF)
-option(UAGENT_USE_SYSTEM_LOGGER "Force find and use system installed spdlog." OFF)
+option(UAGENT_USE_SYSTEM_FASTDDS "Force find and use system installed Fast-DDS." ON)
+option(UAGENT_USE_SYSTEM_FASTCDR "Force find and use system installed Fast-CDR." ON)
+option(UAGENT_USE_SYSTEM_LOGGER "Force find and use system installed spdlog." ON)
 option(UAGENT_FAST_PROFILE "Build FastMiddleware profile." ON)
 option(UAGENT_CED_PROFILE "Build CedMiddleware profile." ON)
 option(UAGENT_DISCOVERY_PROFILE "Build Discovery profile." ON)
-option(UAGENT_P2P_PROFILE "Build P2P discovery profile." ON)
+option(UAGENT_P2P_PROFILE "Build P2P discovery profile." OFF)
 option(UAGENT_SOCKETCAN_PROFILE "Build Agent CAN FD transport." ON)
 option(UAGENT_LOGGER_PROFILE "Build logger profile." ON)
 option(UAGENT_SECURITY_PROFILE "Build security profile." OFF)
