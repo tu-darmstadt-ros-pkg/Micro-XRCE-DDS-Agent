@@ -63,4 +63,7 @@ private:
 } // namespace uxr
 } // namespace eprosima
 
+#include <uxr/agent/logger/FmtOstream.hpp>
+UXR_AGENT_FMT_OSTREAM(eprosima::uxr::CanEndPoint);
+
 #endif //_UXR_AGENT_TRANSPORT_CAN_ENDPOINT_HPP_

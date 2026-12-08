@@ -71,4 +71,7 @@ private:
 } // namespace uxr
 } // namespace eprosima
 
+#include <uxr/agent/logger/FmtOstream.hpp>
+UXR_AGENT_FMT_OSTREAM(eprosima::uxr::MultiSerialEndPoint);
+
 #endif //_UXR_AGENT_TRANSPORT_SERIAL_ENDPOINT_HPP_

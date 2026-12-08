@@ -75,4 +75,7 @@ private:
 } // namespace uxr
 } // namespace eprosima
 
+#include <uxr/agent/logger/FmtOstream.hpp>
+UXR_AGENT_FMT_OSTREAM(eprosima::uxr::IPv4EndPoint);
+
 #endif // UXR_AGENT_TRANSPORT_ENDPOINT_IPV4_ENDPOINT_HPP_

@@ -13156,4 +13156,7 @@ private:
     SequenceNumber_t m_sequence_number;
 };} // namespace dds
 
+#include <uxr/agent/logger/FmtOstream.hpp>
+UXR_AGENT_FMT_OSTREAM(dds::xrce::TransportAddress);
+
 #endif //_UXR_AGENT_TYPES_XRCETYPES_HPP_
